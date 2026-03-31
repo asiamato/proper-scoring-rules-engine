@@ -1,0 +1,12 @@
+# Ignore Data Files
+*.csv
+*.dat
+
+# Ignore Python Caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore MATLAB temp files
+*.asv
+*.mat
