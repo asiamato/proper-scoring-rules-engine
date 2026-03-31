@@ -8,7 +8,7 @@ This project investigates the predictive efficiency of professional bookmakers t
 ## Theoretical Framework
 
 ### 1. Coherence and the Dutch Book Theorem
-Following the formalization in *Sanfilippo (2025)*, a set of betting odds is considered **coherent** if and only if no betting strategy (Dutch Book) guarantees a profit or a loss regardless of the outcome. 
+A set of betting odds is considered **coherent** if and only if no betting strategy (Dutch Book) guarantees a profit or a loss regardless of the outcome. 
 
 Let $H_1, H_2, H_3$ be a partition of the sample space (Home, Draw, Away). Given the bookmaker's quotes $Q = \{q_1, q_2, q_3\}$, the raw implied probabilities are $p_i = 1/q_i$. In practice, $\sum p_i > 1$ (the *overround*). To restore coherence, we apply a normalization mapping:
 $$P(H_i) = \frac{1/q_i}{\sum_{j=1}^3 1/q_j}$$
